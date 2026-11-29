@@ -3,6 +3,8 @@
 一支竖屏副歌 MV 的完整做法：切歌 → 对齐歌词 → 定角色 → 写分镜 → 生成 → 抽帧自查 → 上字幕 → 导出。
 全流程可复现，提示词可以直接抄。
 
+> 在线看：https://wangjiaming-123.github.io/ai-mv-15s/　｜　成片下载：右侧 Releases 里的 v1.0
+
 <img src="images/封面-15秒AI-MV.jpg" width="300" alt="封面" />
 
 ## 成品
